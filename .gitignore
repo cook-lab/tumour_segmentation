@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Output directories
+output/
+tiatoolbox_output/
+
+# Data files
+*.npy
+
+# Jupyter
+.ipynb_checkpoints/
