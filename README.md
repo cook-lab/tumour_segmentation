@@ -18,6 +18,8 @@ This pipeline uses [TIAToolbox](https://tia-toolbox.readthedocs.io/)'s pre-train
 - Per-cell tissue region assignments
 - GeoJSON polygon export for spatial analyses in R
 
+![H&E with segmentation overlay](images/HGSC_SP24_24824_HE_segmentation.png)
+
 ## Quick Start
 
 ```bash
@@ -95,6 +97,8 @@ Or use the provided R script:
 Rscript load_in_sfe.R data/HGSC_SP24_24824 output/sfe_aligned/HGSC_SP24_24824
 ```
 
+![SFE visualization with tissue regions](images/HGSC_SP24_24824_SFE_segmentation.png)
+
 ## Setup
 
 ### Prerequisites
@@ -105,7 +109,6 @@ Rscript load_in_sfe.R data/HGSC_SP24_24824 output/sfe_aligned/HGSC_SP24_24824
 ### Create Python Environment
 
 ```bash
-cd tools/tissue_segmentation
 conda env create -f environment.yml
 conda activate tia_segmentation
 ```
